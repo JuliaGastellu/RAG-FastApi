@@ -1,0 +1,10 @@
+chromadb==1.5.8
+fastapi==0.133.1
+httpx==0.28.1
+openai==2.21.0
+pydantic==2.12.5
+pypdf==6.10.2
+pytest==9.0.2
+python-dotenv==1.2.1
+python-multipart==0.0.22
+uvicorn==0.41.0

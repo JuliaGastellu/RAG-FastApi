@@ -1,0 +1,1 @@
+El segundo documento trata sobre el desarrollo de software ágil. Se enfoca en metodologías como Scrum y Kanban, y cómo mejoran la eficiencia de los equipos de desarrollo. La entrega continua es clave.
